@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Soulmate Komputer - Desain HTML/CSS/JS</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Link ke file CSS eksternal (Tailwind CSS) -->
+  <script>
+    // Konfigurasi Supabase & API untuk produksi
+    // Menyimpan URL Supabase di global window object untuk akses di script.js
+    window.SUPABASE_URL = "https://siemethyyndxakgdteya.supabase.co";
+    // Menyimpan API key Supabase untuk autentikasi anonymous
+    window.SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNpZW1ldGh5eW5keGFrZ2R0ZXlhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjYzMDg2MzYsImV4cCI6MjA4MTg4NDYzNn0.xUiw1r6SPk8fYOe6uRD4PfPkMGSi3dTCFPhXXsHlSUI";
+    // Kosongkan jika tidak ada backend API terpisah
+    // Kosongkan karena menggunakan Supabase langsung
+    window.API_BASE_URL = "";
+  </script>
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+  <!-- Library Lucide Icons: icon library untuk menampilkan ikon -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
+  <!-- Library Supabase JS: untuk database dan file storage -->
+  <script src="script.js?v=2" defer></script>
+  <!-- Script utama website (v=2 untuk prevent caching) -->
+</head>
+<body class="bg-white text-gray-900 antialiased">
+  <!-- Body: background putih, teks warna gelap, rendering halus -->
+  <div id="page" class="min-h-screen bg-white"></div>
+  <!-- Container utama: di-render dinamis oleh script.js -->
+</body>
+</html>
